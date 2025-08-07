@@ -1,0 +1,530 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #030303; /* Satin Black */
+  color: #F2F2F2; /* Platinum White */
+  line-height: 1.6;
+  padding: 0 20px;
+}
+
+header {
+  background-color: #0B0B0C; /* Satin Black */
+  padding: 30px 0;
+  text-align: center;
+  border-bottom: 3px solid #FFD700; /* Gold Jazz Pop */
+  font-family: 'Orbitron', sans-serif;
+  font-size: 3rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-shadow: 0 0 20px #C72C48, 0 0 10px #FFD700; /* Maple Red & Gold Glow */
+  text-transform: uppercase;
+}
+
+header h1 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 3rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #FFD700;
+  text-shadow: 0 0 20px #C72C48, 0 0 10px #FFD700;
+  text-transform: uppercase;
+}
+
+.main-menu h1 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 3rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #FFD700;
+  text-shadow: 0 0 20px #C72C48, 0 0 10px #FFD700;
+  text-transform: uppercase;
+  /* Remove gradient and glow animation if present */
+  background: none;
+  -webkit-background-clip: initial;
+  -webkit-text-fill-color: initial;
+  animation: none;
+}
+
+@keyframes logoGlow {
+  from {
+    text-shadow: 0 0 20px #FFD700, 0 0 10px #FF4F81;
+  }
+  to {
+    text-shadow: 0 0 40px #FF4F81, 0 0 20px #FFD700;
+  }
+}
+
+main {
+  max-width: 1000px;
+  margin: 30px auto;
+  background: #18181A; /* Slightly lighter Satin Black */
+  color: #F2F2F2;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 30px #C0C0C0;
+}
+
+h2 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  font-weight: 500;
+  color: #C72C48; /* Maple Red */
+  text-shadow: 0 0 8px #FFD700;
+}
+
+p {
+  margin-bottom: 15px;
+  font-weight: 300;
+  color: #F2F2F2; /* Platinum White */
+}
+
+.main-menu {
+  background-image: url("img/GIDLEFOREVER.jpg"); /* Update path if needed */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Optional: dark overlay for readability */
+.main-menu::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #3c3b3b(21, 21, 234, 0.7); /* Satin Black overlay */
+  z-index: 0;
+}
+
+.main-menu > * {
+  position: relative;
+  z-index: 1;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  color: #C0C0C0; /* Exquisite Silver */
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: 300;
+  font-size: 1.05rem;
+  transition: color 0.2s;
+}
+
+nav a:hover {
+  color: #FF4F81;
+  text-shadow: 0 0 8px #C72C48;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #18181A;
+}
+
+.hero h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #FFD700;
+  text-shadow: 0 0 10px #80aff1;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+  color: #F2F2F2;
+}
+
+.hero .btn {
+  padding: 10px 20px;
+  border: 2px solid #C72C48;
+  background-color: transparent;
+  color: #C72C48;
+  border-radius: 5px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 0 10px #FFD700;
+}
+.hero .btn:hover {
+  background-color: #C72C48;
+  color: #FFD700;
+  box-shadow: 0 0 20px #FFD700;
+}
+
+.featured {
+  text-align: center;
+  padding: 40px 20px;
+  background-color: #030313;
+}
+
+.card-container {
+  display: inline-block;
+}
+
+.card {
+  display: inline-block;
+  width: 250px;
+  margin: 20px;
+  vertical-align: top;
+  text-align: center;
+  background-color: #18181A;
+  color: #F2F2F2;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px #C0C0C0;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  box-shadow: 0 0 12px #C72C48;
+}
+
+.artist-card img {
+  width: 250px;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px #C72C48;
+  margin-bottom: 10px;
+}
+
+.artists {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.artist-list {
+  display: inline-block;
+}
+
+.artist-card {
+  display: inline-block;
+  width: 250px;
+  margin: 20px;
+  vertical-align: top;
+  text-align: center;
+  color: #F2F2F2;
+}
+
+.page-title {
+  text-align: center;
+  padding: 30px 0;
+  background-color: #0B0B0C;
+}
+
+.page-title h1 {
+  font-size: 1.8rem;
+  color: #FFD700;
+  font-family: 'Orbitron', sans-serif;
+  text-shadow: 0 0 10px #C72C48;
+}
+
+.concerts {
+  text-align: center;
+  background-color: #18181A;
+  padding: 40px 20px;
+ background-image: url('img/bcgsil.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+}
+.concert-card {
+  display: inline-block;
+  width: 250px;
+  margin: 20px;
+  background-color: #0B0B0C;
+  color: #FFD700;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 0 16px #C0C0C0;
+}
+
+.concert-card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  box-shadow: 0 0 10px #C72C48;
+}
+
+.concert-card h3 {
+  font-size: 1.2rem;
+  color: #FFD700;
+  font-family: 'Orbitron', sans-serif;
+  margin-bottom: 10px;
+  text-shadow: 0 0 8px #C72C48;
+}
+
+.concert-card p {
+  font-size: 0.9rem;
+  color: #F2F2F2;
+  margin-bottom: 8px;
+}
+
+.buy-btn {
+  padding: 8px 16px;
+  background-color: #C72C48;
+  color: #F2F2F2;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  box-shadow: 0 0 10px #FFD700;
+}
+
+button, .btn {
+  padding: 10px 20px;
+  border: 2px solid #C0C0C0;
+  background-color: #C72C48;
+  color: #F2F2F2;
+  border-radius: 5px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 0 10px #FF4F81;
+}
+
+button:hover, .btn:hover, .buy-btn:hover {
+  background-color: #FF4F81;
+  color: #C72C48;
+  box-shadow: 0 0 20px #C72C48;
+}
+
+footer {
+  text-align: center;
+  padding: 20px 0;
+  font-size: 0.85rem;
+  color: #F2F2F2;
+  margin-top: 40px;
+  border-top: 1px solid #FFD700;
+  background-color: #0B0B0C;
+}
+
+.aboutus {
+  background-image: url('img/n!j!k0n.JPG'); 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  min-height: 60vh; 
+  padding: 40px 20px;
+}
+
+.aboutus::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgb(23, 23, 24); /* Satin Black overlay */
+  z-index: 0;
+}
+
+.aboutus > * {
+  position: relative;
+  z-index: 1;
+}
+
+.aboutus-banner {
+  width: 100%;
+  height: 220px; 
+  background-image: url('img/IMG_3636.JPG'); /* Update path if needed */
+  background-size: contain;      /* Show full image */
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+/* Optional: dark overlay for readability */
+.aboutus-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(253, 253, 254, 0); /* Satin Black overlay */
+  z-index: 0;
+}
+
+.featured-concerts-title {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #b0c72c; /* Maple Red */
+  text-shadow: 0 0 16px #edff4f, 0 0 8px #C0C0C0;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 30px;
+  animation: aboutGlow 2s infinite alternate;
+}
+
+@keyframes aboutGlow {
+  from {
+    text-shadow: 0 0 10px #C72C48, 0 0 5px #FF4F81;
+  }
+  to {
+    text-shadow: 0 0 20px #FF4F81, 0 0 10px #C72C48;
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 10px;
+  }
+
+  header h1 {
+    font-size: 1.5rem;
+  }
+
+  nav {
+    text-align: center;
+    margin-top: 20px;
+  }
+
+  nav a {
+    display: block;
+    margin: 10px 0;
+    font-size: 1rem;
+  }
+
+  main {
+    padding: 20px;
+  }
+
+  h2 {
+    font-size: 1.25rem;
+  }
+}
+
+form {
+  max-width: 400px;
+  margin: 60px auto;
+  padding: 20px;
+  background-color: #18181A;
+  border-radius: 8px;
+  box-shadow: 0 0 16px #C0C0C0;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #FFD700;
+  text-shadow: 0 0 4px #C72C48;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"] {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 16px;
+  border: 1px solid #C0C0C0;
+  border-radius: 6px;
+  font-size: 15px;
+  background-color: #0B0B0C;
+  color: #F2F2F2;
+  box-shadow: 0 0 8px #C72C48;
+}
+
+button[type="submit"] {
+  width: 100%;
+  padding: 10px;
+  background-color: #C72C48;
+  color: #F2F2F2;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: bold;
+  box-shadow: 0 0 10px #FFD700;
+}
+
+button[type="submit"]:hover {
+  background-color: #FFD700;
+  color: #C72C48;
+  box-shadow: 0 0 20px #C72C48;
+}
+
+.admin-container {
+  max-width: 1000px;
+  margin: 40px auto;
+  background-color: #18181A;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 30px #C0C0C0;
+  color: #F2F2F2;
+}
+
+.admin-container h1 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 40px;
+  font-weight: 500;
+  color: #FFD700;
+  text-shadow: 0 0 10px #C72C48;
+}
+
+.admin-container h2 {
+  font-size: 1.4rem;
+  margin-top: 40px;
+  margin-bottom: 20px;
+  color: #C72C48;
+  border-bottom: 2px solid #FFD700;
+  padding-bottom: 6px;
+  text-shadow: 0 0 8px #C72C48;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 40px;
+}
+
+.admin-table th,
+.admin-table td {
+  border: 1px solid #C0C0C0; /* Exquisite Silver */
+  padding: 10px 12px;
+  text-align: left;
+  font-size: 0.95rem;
+  color: #F2F2F2; /* Platinum White */
+  background-color: #0B0B0C; /* Satin Black */
+}
+
+.admin-table th {
+  background-color: #0B0B0C; /* Satin Black */
+  font-weight: 600;
+  color: #C72C48; /* Maple Red */
+  text-shadow: 0 0 6px #FF4F81; /* Neon Rose glow */
+}
+
+.admin-table tr:nth-child(even) {
+  background-color: #18181A; /* Slightly lighter Satin Black */
+}
+
+.admin-table tr:hover {
+  background-color: #C72C48; /* Maple Red */
+  color: #FF4F81; /* Neon Rose */
+}
+
+
